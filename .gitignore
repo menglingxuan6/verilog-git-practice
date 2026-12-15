@@ -1,0 +1,11 @@
+# Verilator / simulation outputs
+build/
+obj_dir/
+*.vcd
+*.fst
+*.vvp
+
+# Editor and operating-system files
+.vscode/
+*.swp
+.DS_Store
